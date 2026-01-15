@@ -1,49 +1,92 @@
 # Wilmot Clone
 
-A Wilmot's Warehouse inspired organization game for portfolio hero section.
+A Wilmot's Warehouse-inspired organization game for portfolio hero sections.
 
-## Concept
+## What Is This?
 
-A little character (Buddy) organizes colored pieces into silhouette patterns. Players can help by clicking pieces and dropping them, or hover over the research station to generate more pieces.
+A little character named **Buddy** organizes colored pieces into silhouette patterns. Visitors can watch passively or help by clicking pieces and dropping them in the right places. Either way, the work gets done.
 
-**Metaphor**: Research reveals requirements → gather pieces → deliver to needs → repeat forever (Sisyphus joy)
+**It's a visual metaphor for design work**: research reveals requirements, you gather the pieces, deliver solutions, and then do it again. Sisyphus, but happy.
 
-## Tech Stack
+## Screenshots
 
-- **Phaser 3** - Game framework
-- **Vite** - Build tool
-- **Vanilla JS** - No framework
+*Coming soon*
 
-## Development
+## Quick Start
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Build
+Open http://localhost:5173
+
+## Documentation
+
+- **[SPECS.md](./SPECS.md)** — Full game specification, mechanics, checklist
+- **[CLAUDE.md](./CLAUDE.md)** — Instructions for AI-assisted development
+
+## Tech Stack
+
+- [Phaser 3](https://phaser.io/) — Game framework
+- [Vite](https://vitejs.dev/) — Build tool
+- Vanilla JavaScript
+
+## Features
+
+### Implemented
+- ✅ Buddy character with expressive eyes
+- ✅ Three piece colors (red, teal, yellow)
+- ✅ Multiple silhouettes with color requirements
+- ✅ Click pieces to collect on cursor
+- ✅ Drop pieces on silhouettes
+- ✅ Buddy AI: wanders, picks up, delivers
+- ✅ Research station: hover to generate pieces
+
+### Planned
+- ⬜ Wilmot-style piece carrying (rotation)
+- ⬜ Buddy reactions (happy on completion)
+- ⬜ Sisyphus progress bar
+- ⬜ Sound effects
+- ⬜ Mobile touch support
+- ⬜ Piece tooltips (hidden meaning)
+
+## Embedding
+
+Build and host the `dist/` folder:
 
 ```bash
 npm run build
 ```
 
-Output goes to `dist/` - can be embedded via iframe or static hosting.
+Then embed via iframe:
 
-## Features
+```html
+<iframe
+  src="https://your-host.com/wilmot-clone/"
+  width="800"
+  height="600"
+  frameborder="0">
+</iframe>
+```
 
-- [x] Buddy character with eyes that follow cursor
-- [x] Colored pieces scattered in scene
-- [x] Silhouettes that need specific colors
-- [x] Click pieces to pick up (follow cursor)
-- [x] Drop pieces on silhouettes
-- [x] Buddy AI: walks to pieces, carries to silhouettes
-- [x] Research station: hover to generate pieces
-- [ ] Sisyphus progress bar (drains over time)
-- [ ] Sound effects
-- [ ] More personality animations
+## The Metaphor
 
-## Embedding in WordPress
+| Game | Meaning |
+|------|---------|
+| Silhouettes | Client/product needs |
+| Research station | Discovery phase |
+| Scattered pieces | Research findings, constraints |
+| Buddy gathering | Methodical design process |
+| Player helping | Collaboration |
+| Completed shapes | Delivered solutions |
+| Sisyphus drain | Work never ends; you maintain order |
 
-Build the project, then either:
-1. Host on GitHub Pages / Netlify and iframe
-2. Upload dist/ to WordPress media and use Custom HTML block
+## License
+
+MIT
+
+## Credits
+
+- Inspired by [Wilmot's Warehouse](https://store.steampowered.com/app/839870/Wilmots_Warehouse/)
+- Built with [Phaser 3](https://phaser.io/)
